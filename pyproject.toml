@@ -4,9 +4,48 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ssh-clipboard-doctor"
-version = "0.1.0"
-requires-python = ">=3.11"
-description = "Diagnose clipboard issues across macOS, SSH, tmux and X11"
+version = "0.2.0"
+requires-python = ">=3.9"
+description = "Read-only CLI doctor for clipboard issues across macOS, Linux (X11/Wayland), WSL, Windows, SSH, and tmux"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Zhangs-11" }]
+keywords = [
+  "ssh",
+  "clipboard",
+  "tmux",
+  "x11",
+  "wayland",
+  "osc52",
+  "wsl",
+  "xclip",
+  "diagnostics",
+  "cli",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Intended Audience :: System Administrators",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: MacOS",
+  "Operating System :: Microsoft :: Windows",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: System :: Networking",
+  "Topic :: Terminals",
+  "Topic :: Utilities",
+]
+
+[project.urls]
+Homepage = "https://github.com/Zhangs-11/ssh-clipboard-doctor"
+Repository = "https://github.com/Zhangs-11/ssh-clipboard-doctor"
+Issues = "https://github.com/Zhangs-11/ssh-clipboard-doctor/issues"
 
 [project.scripts]
 ssh-clipboard-doctor = "ssh_clipboard_doctor:main"
