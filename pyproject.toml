@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ssh-clipboard-doctor"
+version = "0.1.0"
+requires-python = ">=3.11"
+description = "Diagnose clipboard issues across macOS, SSH, tmux and X11"
+
+[project.scripts]
+ssh-clipboard-doctor = "ssh_clipboard_doctor:main"
+
+[tool.setuptools]
+py-modules = ["ssh_clipboard_doctor"]
